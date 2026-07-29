@@ -1,0 +1,66 @@
+:root {
+  --green-dark: #2d6a4f;
+  --green-mid: #40916c;
+  --green-light: #95d5b2;
+  --bg: #f0f7f4;
+  --white: #ffffff;
+  --text: #1b4332;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; scroll-behavior: smooth; font-family: 'Segoe UI', sans-serif; }
+body { color: var(--text); background: var(--white); }
+
+.navbar { display: flex; justify-content: space-between; align-items: center; padding: 1.2rem 8%; background: var(--white); box-shadow: 0 2px 10px rgba(0,0,0,0.05); position: fixed; width: 100%; top: 0; z-index: 1000; }
+.logo { font-size: 1.5rem; font-weight: 700; color: var(--green-dark); }
+.nav-links { display: flex; list-style: none; gap: 2rem; flex-wrap: wrap; }
+.nav-links a { text-decoration: none; color: var(--text); font-weight: 500; transition: 0.3s; }
+.nav-links a:hover, .nav-links a.active { color: var(--green-mid); border-bottom: 2px solid var(--green-mid); }
+
+.hero { display: flex; align-items: center; justify-content: center; text-align: center; padding: 8rem 8% 4rem; min-height: 90vh; background: linear-gradient(135deg, var(--green-light), var(--bg)); }
+.hero-text h1 { font-size: 3rem; margin-bottom: 0.5rem; }
+.hero-text h1 span { color: var(--green-dark); }
+.hero-text h2 { font-size: 1.6rem; color: var(--green-mid); margin-bottom: 1rem; }
+.hero-text p { font-size: 1.1rem; margin-bottom: 2rem; max-width: 700px; margin-left: auto; margin-right: auto; }
+
+.btn { padding: 0.9rem 2rem; background: var(--green-dark); color: white; border-radius: 8px; text-decoration: none; font-weight: 600; margin: 0.5rem; transition: 0.3s; display: inline-block; }
+.btn:hover { background: var(--green-mid); transform: translateY(-2px); }
+.btn-outline { background: transparent; border: 2px solid var(--green-dark); color: var(--green-dark); }
+.btn-outline:hover { background: var(--green-dark); color: white; }
+
+.section { padding: 5rem 8%; }
+.bg-light { background: var(--bg); }
+.section-title { text-align: center; font-size: 2.5rem; margin-bottom: 3rem; color: var(--green-dark); }
+
+.about-text h3 { color: var(--green-mid); margin-top: 1.5rem; margin-bottom: 0.5rem; }
+.about-text p { line-height: 1.8; margin-bottom: 1rem; }
+.education-item { background: var(--white); padding: 1rem; border-radius: 8px; margin-bottom: 1rem; border-left: 4px solid var(--green-mid); box-shadow: 0 2px 8px rgba(0,0,0,0.05); }
+.marks { color: var(--green-dark); font-weight: 700; font-size: 1.1rem; }
+
+.skills-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 1.5rem; }
+.skill-card { background: var(--white); padding: 1.5rem; text-align: center; border-radius: 10px; font-weight: 600; border: 2px solid var(--green-light); transition: 0.3s; }
+.skill-card:hover { background: var(--green-mid); color: white; transform: translateY(-5px); }
+
+.projects-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; }
+.project-card { background: var(--bg); padding: 2rem; border-radius: 12px; border-left: 4px solid var(--green-mid); transition: 0.3s; }
+.project-card:hover { transform: translateY(-5px); box-shadow: 0 10px 20px rgba(0,0,0,0.1); }
+.project-card h3 { color: var(--green-dark); margin-bottom: 1rem; }
+.btn-small { padding: 0.6rem 1.2rem; background: var(--green-mid); color: white; border-radius: 6px; text-decoration: none; font-size: 0.9rem; display: inline-block; margin-top: 1rem; }
+
+.achievements-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; }
+.achievement-card { background: var(--white); padding: 2rem; border-radius: 12px; border-top: 4px solid var(--green-mid); box-shadow: 0 5px 15px rgba(45, 106, 79, 0.1); transition: 0.3s; }
+.achievement-card:hover { transform: translateY(-5px); }
+.achievement-card h3 { color: var(--green-dark); margin-bottom: 1rem; }
+
+.contact-container { text-align: center; }
+.contact-container p { font-size: 1.1rem; margin-bottom: 1rem; }
+.contact-container a { color: var(--green-dark); text-decoration: none; font-weight: 600; }
+.socials a { margin: 0 10px; }
+
+footer { text-align: center; padding: 2rem; background: var(--green-dark); color: white; }
+
+@media (max-width: 768px) {
+  .navbar { padding: 1rem 5%; }
+  .nav-links { gap: 1rem; font-size: 0.9rem; }
+  .hero-text h1 { font-size: 2.2rem; }
+  .section { padding: 3rem 5%; }
+}
